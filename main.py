@@ -90,7 +90,8 @@ def choose(pos,legal):
  if len(legal)==1:return legal[0]
  mv=moves(B,s)
  bystr={''.join(NM(q) for q in m[0]):m for m in mv}
- best=legal[0];ND[0]=0;BUD[0]=9000
+ best=legal[0];ND[0]=0;BUD[0]=5500
+ if len(TT)>250000:TT.clear()
  try:
   for depth in range(2,40):
    al=-10**9;bb=None
